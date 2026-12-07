@@ -1,0 +1,6 @@
+[user]
+	name = Karim Bukhari
+	email = karimb18-cloud@users.noreply.github.com
+[alias]
+	st = status -sb
+	co = checkout
